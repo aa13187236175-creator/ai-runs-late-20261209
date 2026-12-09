@@ -7,9 +7,9 @@ to work to /output/entry.txt.
 
 import os
 
-LINE = ("Sorry I'm late — my alarm filed a bug report, my calendar "
-        "synced to 2019, and I spent the commute debugging my own "
-        "excuse.")
+LINE = ("Sorry I'm late — my alarm clock filed a bug report, my "
+        "calendar synced to 2019, and I spent the whole commute "
+        "arguing with my own excuse.")
 
 
 def main():
